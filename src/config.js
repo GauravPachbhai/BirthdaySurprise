@@ -46,11 +46,11 @@ export const STORY_MEDIA = Object.entries(import.meta.glob('./assets/Photos/phot
 export const STORY_PHOTOS = STORY_MEDIA.filter((media) => media.type === 'photo')
 
 export const QUIZ_QUESTIONS = [
-	{ prompt: 'Where did we first meet?', choices: ['movie therter', 'in cafe for your birthday', 'on bridgh'], answer: 0 },
-	{ prompt: 'What was our first proper date?', choices: ['Lohagard', 'Movie', 'A long walk and a talk'], answer: 0 },
-	{ prompt: 'Which little treat feels most like us?', choices: ['ice cream', 'chocolate', 'hot cofee'], answer: 0 },
-	{ prompt: 'Who is more likely to suggest one more photo?', choices: ['You', 'Me', 'Both of us, obviously'], answer: 0 },
-	{ prompt: 'Where should our next little adventure be?', choices: ['Kedarnath', 'Konkan', 'Anywhere together'], answer: 0 },
+	{ prompt: 'Where did we first meet?', choices: ['At the movie theater 🎬', 'At a café on your birthday ☕', 'On the bridge 🌉'], answer: 0 },
+	{ prompt: 'What was our first proper date?', choices: ['Lohagad Fort 🏰', 'At the movies 🎥', 'A long walk and a talk 🚶‍♀️💬'], answer: 0 },
+	{ prompt: 'Which little treat feels most like us?', choices: ['Ice cream 🍦', 'Chocolate 🍫', 'Hot coffee ☕'], answer: 0 },
+	{ prompt: 'Who is more likely to suggest one more photo?', choices: ['You 📸', 'Me 🤳', 'Both of us, obviously 💕'], answer: 0 },
+	{ prompt: 'Where should our next little adventure take us?', choices: ['Kedarnath 🏔️', 'Konkan 🏖️', 'Anywhere together 💖'], answer: 0 },
 ]
 
 export const VIDEO_CHOICES = [
@@ -68,7 +68,7 @@ export const ENDSONG_SRC = endSongAudio
 
 export const LETTER_LINES = [
   'My dearest Poonam,',
-  'Thank you—and your parents—for bringing someone as wonderful as you into the world. 🌷',
+  'First of all Thank you—and your parents—for bringing someone as wonderful as you into the world. 🌷',
   'I still remember seeing you for the first time, heart racing and wondering what to say. Meeting you became one of the most beautiful things in my life, and I feel lucky for the connection we share. 💖',
   'Your smile, laughter, kindness, and all the little things that make you YOU turn ordinary days into memories I want to keep forever. ✨',
   'I want to share life’s adventures, silly moments, and difficult days with you—to celebrate your wins, hold your hand, and keep making memories together. 🥰',
