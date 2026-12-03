@@ -1,0 +1,1 @@
+Add up to eight JPG photos here as `photo-01.jpg` through `photo-08.jpg`. Order them from the first photo together to the latest. Their captions are in `src/config.js`.

@@ -1,0 +1,1 @@
+Add up to three MP4 videos as `video-1.mp4`, `video-2.mp4`, and `video-3.mp4`. Optional thumbnail images use matching names `poster-1.jpg` through `poster-3.jpg`.

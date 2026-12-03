@@ -1,0 +1,1 @@
+Add the special letter photo as `photo.jpg`. Edit the letter lines in `src/config.js`.

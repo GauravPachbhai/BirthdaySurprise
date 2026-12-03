@@ -1,0 +1,1 @@
+Add the recorded song as `song.mp3`. The page waits for a tap before playback.

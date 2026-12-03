@@ -1,0 +1,1 @@
+This page has no media. Add your five questions, choices, and correct choice indexes in `src/config.js` under `QUIZ_QUESTIONS`.

@@ -1,0 +1,1 @@
+Add the final photo together as `photo.jpg`.
